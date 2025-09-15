@@ -1,0 +1,61 @@
+Stroke Risk Prediction Model Documentation
+=========================================
+
+Project Overview
+----------------
+This project implements a machine learning-based system to predict stroke risk using clinical and symptom data. The workflow includes data preprocessing, model training and evaluation, feature importance analysis, explainable AI, and deployment as a web application.
+
+Data Description
+----------------
+- Source: stroke_risk_dataset.csv
+- Features: 15 binary symptom/risk factors (e.g., Chest Pain, Dizziness), 1 numeric feature (Age)
+- Target: At Risk (Binary) [0 = Not at risk, 1 = At risk]
+- Excluded: Stroke Risk (%) (to avoid data leakage)
+
+Preprocessing
+-------------
+- All features except Age are binary (0/1)
+- Age: missing values filled with median
+- No categorical encoding required
+- Target and Stroke Risk (%) columns excluded from input features
+- SMOTE applied to balance classes in training data
+
+Model Development
+-----------------
+- Algorithms: Random Forest, AdaBoost, CatBoost, Extra Trees
+- Hyperparameter tuning: GridSearchCV with 3-fold cross-validation
+- Evaluation metrics: Accuracy, Precision, Recall, F1, AUC-ROC, Confusion Matrix
+- Feature importance plotted for tree-based models
+- Overfitting checked by comparing train/test accuracy
+
+Explainable AI
+--------------
+- SHAP (Shapley Additive Explanations) used to interpret model predictions
+- SHAP summary plots generated for user input in the web app
+
+Web Application
+---------------
+- Built with Flask
+- User inputs symptoms (Yes/No) and Age
+- Predicts stroke risk and probability
+- Displays SHAP plot for explainability
+- Styled with Bootstrap and custom CSS
+
+How to Run
+----------
+1. Install dependencies:
+   pip install pandas scikit-learn catboost shap flask imbalanced-learn matplotlib seaborn
+2. Run model_training.py to train and save models
+3. Run app.py to start the web application
+4. Access the app in your browser at http://localhost:5000
+
+Notes
+-----
+- Do not use Stroke Risk (%) as a feature to avoid target leakage
+- Ensure input features in the web app match those used for training
+- For best results, retrain the model if the dataset is updated
+
+Authors
+-------
+- [Your Name]
+- [Date]

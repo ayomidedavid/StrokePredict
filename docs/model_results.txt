@@ -1,0 +1,72 @@
+
+RandomForest Results:
+accuracy: 0.9518571428571428
+precision: 0.9641123694660979
+recall: 0.9616372038436147
+f1: 0.9628731959898645
+auc: 0.9922136718795234
+classification_report:               precision    recall  f1-score   support
+
+           0      0.929     0.934     0.932      7367
+           1      0.964     0.962     0.963     13633
+
+    accuracy                          0.952     21000
+   macro avg      0.947     0.948     0.947     21000
+weighted avg      0.952     0.952     0.952     21000
+
+train_accuracy: 1.0
+test_accuracy: 0.9518571428571428
+
+AdaBoost Results:
+accuracy: 0.9993809523809524
+precision: 0.9999265893407723
+recall: 0.999119782879777
+f1: 0.9995230232984773
+auc: 0.999976760929838
+classification_report:               precision    recall  f1-score   support
+
+           0      0.998     1.000     0.999      7367
+           1      1.000     0.999     1.000     13633
+
+    accuracy                          0.999     21000
+   macro avg      0.999     0.999     0.999     21000
+weighted avg      0.999     0.999     0.999     21000
+
+train_accuracy: 0.9994498758291157
+test_accuracy: 0.9993809523809524
+
+CatBoost Results:
+accuracy: 0.9993809523809524
+precision: 0.999266862170088
+recall: 0.9997799457199442
+f1: 0.9995233380999523
+auc: 0.9999991138486529
+classification_report:               precision    recall  f1-score   support
+
+           0      1.000     0.999     0.999      7367
+           1      0.999     1.000     1.000     13633
+
+    accuracy                          0.999     21000
+   macro avg      0.999     0.999     0.999     21000
+weighted avg      0.999     0.999     0.999     21000
+
+train_accuracy: 0.9999371286661847
+test_accuracy: 0.9993809523809524
+
+ExtraTrees Results:
+accuracy: 0.9428095238095238
+precision: 0.9520727272727273
+recall: 0.9602435267365951
+f1: 0.9561406712193696
+auc: 0.9886275418367734
+classification_report:               precision    recall  f1-score   support
+
+           0      0.925     0.911     0.918      7367
+           1      0.952     0.960     0.956     13633
+
+    accuracy                          0.943     21000
+   macro avg      0.939     0.935     0.937     21000
+weighted avg      0.943     0.943     0.943     21000
+
+train_accuracy: 1.0
+test_accuracy: 0.9428095238095238

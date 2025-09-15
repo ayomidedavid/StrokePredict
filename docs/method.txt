@@ -1,0 +1,27 @@
+This study will employ a systematic approach to develop a machine learning-based stroke risk prediction model using clinical data. The methodology is organized into four main phases: data acquisition and preprocessing, model development, model evaluation, and deployment.
+1. Data Acquisition and Preprocessing
+Clinical data relevant to stroke risk factors will be obtained from publicly available repositories such as Kaggle and other open-access medical datasets. The dataset is expected to include features such as age, hypertension, heart disease, BMI, smoking status, and glucose levels. The following preprocessing steps will be performed:
+•	Data Cleaning: Handling missing values using imputation techniques and removing irrelevant or inconsistent entries.
+•	Feature Encoding: Converting categorical variables (e.g., smoking status) into numerical format using one-hot encoding or label encoding.
+•	Feature Scaling: Normalizing or standardizing continuous variables (e.g., BMI, glucose level) to ensure comparability across features.
+•	Train-Test Split: Dividing the dataset into 70% training data and 30% testing data to evaluate model generalization performance.
+________________________________________
+2. Model Development
+Multiple supervised machine learning algorithms will be implemented and trained on the preprocessed dataset. These include:
+•	Random Forest 
+•	AdaBoost 
+•	CatBoost 
+•	Extra Tree
+Hyperparameter tuning will be performed using grid search or randomized search with k-fold cross-validation to optimize model performance.
+________________________________________
+3. Model Evaluation
+The trained models will be tested on the unseen 30% test set, and their performance will be compared using the following evaluation metrics:
+•	Accuracy – to measure the overall correctness of predictions.
+•	Precision – to assess the proportion of correctly predicted stroke cases among all predicted stroke cases.
+•	Recall (Sensitivity) – to measure the ability of the model to correctly identify stroke cases.
+•	F1-Score – to provide a balanced measure between precision and recall.
+•	AUC-ROC – to evaluate the ability of the model to distinguish between stroke and non-stroke cases.
+The model with the best performance across these metrics will be selected for deployment.
+________________________________________
+4. Model Interpretability and Deployment
+The best-performing model will be interpreted using SHAP (Shapley Additive Explanations) to understand how each clinical feature contributes to the stroke risk prediction. Finally, the selected model will be integrated into a Python-based web application that allows clinicians and researchers to input patient data and receive real-time stroke risk predictions, enabling early intervention and improved decision-making.
